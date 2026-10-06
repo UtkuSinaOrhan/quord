@@ -80,7 +80,3 @@ npx expo start
 - [ ] Implement audio recording module and permissions in React Native.
 - [ ] Spotify OAuth2 and Playlist creation integration.
 - [ ] Apple Music MusicKit integration.
-
-## 📄 License
-
-This project is licensed under the [MIT License](LICENSE).
