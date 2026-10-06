@@ -1,6 +1,6 @@
 *Bu belgenin diğer dil seçenekleri: [English](README.md)*
 
-git# Quord 🎵 
+# Quord 🎵 
 
 Quord, müzikologlar, DJ'ler ve müzik tutkunları için geliştirilmiş gelişmiş bir yapay zeka destekli müzik analizi ve keşif platformudur. Standart "şarkı bulma" uygulamalarından farklı olarak Quord, dinlediği sesin derin müzikal yapısını (makam, gam, BPM, enstrüman dağılımı) analiz eder, veritabanındaki diğer şarkılarla matematiksel benzerlik oranlarını hesaplar ve Spotify/Apple Music ile tam entegre çalma listeleri oluşturur.
 
