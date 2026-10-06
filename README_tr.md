@@ -120,8 +120,4 @@ npx expo start
 
 * [ ] Spotify OAuth2 ve Playlist oluşturma entegrasyonu.
 
-* [ ] Apple Music MusicKit entegrasyonu.
-
-## 📄 Lisans
-
-Bu proje [MIT Lisansı](LICENSE) altında lisanslanmıştır.
+* [ ] Apple Music MusicKit entegrasyonu
