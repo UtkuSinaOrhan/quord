@@ -1,0 +1,11 @@
+# torch'u ekran kartina uygun surumle ayrica kurun (README'ye bakin)
+torch>=2.6
+transformers==4.57.6
+librosa>=0.10
+soundfile
+scipy
+numpy
+pandas
+scikit-learn>=1.4
+tqdm
+matplotlib
